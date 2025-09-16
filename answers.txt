@@ -6,3 +6,6 @@ Provides deliverables for customer over time as things are added instead of prov
 Cons: 
 Requires communication and feedback from the customer during the process.
 Gets harder to coordinate with larger numbers of people, and budgets and schedules can change during the process.
+
+Question 2: 
+The Scrum master is in charge of assigning tasks to different people on the team and assigning priority to each task. The prodect owner communicates more with the customer and the team, providing information about what the development team is working on and what information the customers want to provide to the development team.
