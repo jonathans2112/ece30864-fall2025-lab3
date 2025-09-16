@@ -1,1 +1,8 @@
+Question 1: 
+Pros:
+Less rigid than waterfall development and allows for features to be added iteratively.
+Provides deliverables for customer over time as things are added instead of providing nothing until the very end.
 
+Cons: 
+Requires communication and feedback from the customer during the process.
+Gets harder to coordinate with larger numbers of people, and budgets and schedules can change during the process.
