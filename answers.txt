@@ -23,3 +23,9 @@ Daily Scrum Meeting:
 Sprint Retrospective Meeting
 - Identify what went well and poorly during the sprint.
 - Try to solve things that caused issues and reinforce good behaviors.
+
+Question 4:
+Epic: Large bodies of work that can be broken down. Large scale features with different components and steps to implement.
+Story: A smaller task that makes up an Epic. Can be explained in a few sentences.
+Bug:  A problem that can block the development of other tasks or stories, and prevents epics or stories from being completed.
+Task: A unit of work that needs to be completed. Can be split into subtasks as well.
