@@ -9,3 +9,17 @@ Gets harder to coordinate with larger numbers of people, and budgets and schedul
 
 Question 2: 
 The Scrum master is in charge of assigning tasks to different people on the team and assigning priority to each task. The prodect owner communicates more with the customer and the team, providing information about what the development team is working on and what information the customers want to provide to the development team.
+
+Question 3: 
+The three types of meetings during a sprint cycle are:
+Planning Meeting:
+- Choosing which backlog items to work on during the sprint.
+- Assigning priority to items and trying to estimate how much time and effort goes into each item.
+
+Daily Scrum Meeting:
+- Communicate between development team members on progress on assigned work.
+- Reporting plans for the near future and alerting of blocks on tasks.
+
+Sprint Retrospective Meeting
+- Identify what went well and poorly during the sprint.
+- Try to solve things that caused issues and reinforce good behaviors.
